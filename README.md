@@ -11,10 +11,6 @@ Soy profesora de Educación Especial, con una amplia trayectoria trabajando con 
 
 Mi experiencia profesional orienta mi interés por la accesibilidad digital, el diseño inclusivo y la enseñanza de tecnologías.
 
-## Áreas de interés profesional
-
-<img src="./assets/areas-es.svg" alt="Análisis de Datos · Ingeniería de IA · Ingeniería de Datos · Educación Tecnológica" width="100%">
-
 <img src="./assets/wave-divider.svg" alt="" width="100%">
 
 ## Qué puedo aportar
