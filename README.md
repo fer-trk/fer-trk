@@ -1,8 +1,8 @@
 <img src="./banner.png" alt="Fernanda Torok · FER-TRK. Datos, inteligencia artificial, tecnología y educación. Ilustración de olas de inspiración ukiyo-e en azul petróleo y magenta." width="100%">
 
 <p align="center">
-<a href="./README.md"><img src="https://img.shields.io/badge/ES-Espa%C3%B1ol-033247?style=for-the-badge" alt="Español"></a>
-<a href="./README.en.md"><img src="https://img.shields.io/badge/EN-English-802359?style=for-the-badge" alt="English"></a>
+<a href="./README.md"><img src="https://img.shields.io/badge/ES-Espa%C3%B1ol-005B73?style=for-the-badge" alt="Español"></a>
+<a href="./README.en.md"><img src="https://img.shields.io/badge/EN-English-BA0065?style=for-the-badge" alt="English"></a>
 </p>
 
 ## Sobre mí
@@ -38,17 +38,35 @@ Pensamiento analítico · Perspectiva inclusiva · Diseño centrado en las perso
 
 ## Ecosistema tecnológico
 
-**Data & Analytics**  
-![Python](https://img.shields.io/badge/Python-033247?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-094F65?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-033247?style=flat-square&logo=pandas&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-094F65?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-033247?style=flat-square&logo=jupyter&logoColor=white)
+Herramientas utilizadas en mis proyectos formativos y áreas de desarrollo profesional.
 
-**AI & MLOps**  
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-802359?style=flat-square&logo=scikitlearn&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-802359?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-802359?style=flat-square) ![LLMs](https://img.shields.io/badge/LLMs-802359?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-094F65?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-033247?style=flat-square)
+**Lenguajes y entorno**
 
-**Data Engineering**  
-![ETL](https://img.shields.io/badge/ETL-094F65?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-033247?style=flat-square&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-094F65?style=flat-square&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-005B73?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-005B73?style=for-the-badge) ![Jupyter](https://img.shields.io/badge/Jupyter-005B73?style=for-the-badge&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-005B73?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-005B73?style=for-the-badge&logo=github&logoColor=white)
 
-**UX/UI & Accessibility**  
-![UX/UI](https://img.shields.io/badge/UX%2FUI-802359?style=flat-square) ![Digital Accessibility](https://img.shields.io/badge/Digital%20Accessibility-802359?style=flat-square) ![Inclusive Design](https://img.shields.io/badge/Inclusive%20Design-802359?style=flat-square)
+**Análisis y visualización**
+
+![Pandas](https://img.shields.io/badge/Pandas-005B73?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-005B73?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-005B73?style=for-the-badge&logo=scipy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-005B73?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-005B73?style=for-the-badge) ![Plotly](https://img.shields.io/badge/Plotly-005B73?style=for-the-badge&logo=plotly&logoColor=white) ![Bokeh](https://img.shields.io/badge/Bokeh-005B73?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power%20BI-005B73?style=for-the-badge) ![Dash](https://img.shields.io/badge/Dash-005B73?style=for-the-badge&logo=plotly&logoColor=white)
+
+**Machine Learning y visión artificial**
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-BA0065?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Optuna](https://img.shields.io/badge/Optuna-BA0065?style=for-the-badge) ![YOLO](https://img.shields.io/badge/YOLO-BA0065?style=for-the-badge) ![Ultralytics](https://img.shields.io/badge/Ultralytics-BA0065?style=for-the-badge) ![PyAV](https://img.shields.io/badge/PyAV-BA0065?style=for-the-badge) ![FFmpeg](https://img.shields.io/badge/FFmpeg-BA0065?style=for-the-badge&logo=ffmpeg&logoColor=white)
+
+**NLP e IA generativa**
+
+![NLP](https://img.shields.io/badge/NLP-BA0065?style=for-the-badge) ![LLMs](https://img.shields.io/badge/LLMs-BA0065?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-BA0065?style=for-the-badge&logo=langchain&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-BA0065?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-BA0065?style=for-the-badge)
+
+**Ingeniería de datos y bases de datos**
+
+![ETL](https://img.shields.io/badge/ETL-005B73?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-005B73?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-005B73?style=for-the-badge&logo=sqlite&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-005B73?style=for-the-badge&logo=sqlalchemy&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-005B73?style=for-the-badge)
+
+**MLOps, integración y despliegue**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-005B73?style=for-the-badge&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-005B73?style=for-the-badge&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-005B73?style=for-the-badge&logo=docker&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-005B73?style=for-the-badge) ![Amazon RDS](https://img.shields.io/badge/Amazon%20RDS-005B73?style=for-the-badge) ![CloudFront](https://img.shields.io/badge/CloudFront-005B73?style=for-the-badge) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-005B73?style=for-the-badge&logo=githubactions&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-005B73?style=for-the-badge&logo=pytest&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-005B73?style=for-the-badge&logo=streamlit&logoColor=white)
+
+**UX/UI y accesibilidad**
+
+![UX/UI](https://img.shields.io/badge/UX%2FUI-BA0065?style=for-the-badge) ![Diseño inclusivo](https://img.shields.io/badge/Dise%C3%B1o%20inclusivo-BA0065?style=for-the-badge) ![Accesibilidad digital](https://img.shields.io/badge/Accesibilidad%20digital-BA0065?style=for-the-badge)
 
 <img src="./assets/wave-divider.svg" alt="" width="100%">
 
