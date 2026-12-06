@@ -11,10 +11,6 @@ I am a Special Education teacher with many years of experience working with peop
 
 My professional experience informs my interest in digital accessibility, inclusive design and technology education.
 
-## Professional interests
-
-<img src="./assets/areas-en.svg" alt="Data Analytics · AI Engineering · Data Engineering · Technology Education" width="100%">
-
 <img src="./assets/wave-divider.svg" alt="" width="100%">
 
 ## What I bring
